@@ -24,7 +24,27 @@
 
 ---
 
-## 版本信息
+## 二、真机运行截图
+
+<div align="center">
+
+| 开屏页 | 总览首页 |
+| :---: | :---: |
+| <img src="screenshots/370405f408e361b6ad9e2ca7de632043.jpg" width="280"/> | <img src="screenshots/bb0582103ab869381d58b92c5e1fad48.jpg" width="280"/> |
+
+| 趋势分析 | 应用排行 |
+| :---: | :---: |
+| <img src="screenshots/a4068f480dd8d7f14c5336f6c345e55a.jpg" width="280"/> | <img src="screenshots/e7973344ad0a62cd102164e8bff1f8d6.jpg" width="280"/> |
+
+| 设置页 | |
+| :---: | :---: |
+| <img src="screenshots/de48f2fcbef5ddb308570d5551bf8a6d.jpg" width="280"/> | &nbsp; |
+
+</div>
+
+---
+
+## 三、版本信息
 
 | 项目 | 值 |
 | --- | --- |
@@ -46,7 +66,7 @@
 
 ---
 
-## 二、功能特性
+## 四、功能特性
 
 | 模块 | 能力说明 |
 | --- | --- |
@@ -63,7 +83,7 @@
 
 ---
 
-## 三、技术栈
+## 五、技术栈
 
 | 分类 | 选型 |
 | --- | --- |
@@ -79,7 +99,7 @@
 
 ---
 
-## 四、系统架构
+## 六、系统架构
 
 ```
 ┌─────────────────────────────────────────────────────┐
@@ -110,7 +130,7 @@
 
 ---
 
-## 五、项目结构
+## 七、项目结构
 
 ```
 app/src/main/java/com/yangleduo/trafficmonitoring/
@@ -144,7 +164,7 @@ app/src/main/java/com/yangleduo/trafficmonitoring/
 
 ---
 
-## 六、环境要求
+## 八、环境要求
 
 - Android Studio Ladybug 及以上
 - JDK 21
@@ -153,7 +173,7 @@ app/src/main/java/com/yangleduo/trafficmonitoring/
 
 ---
 
-## 七、快速开始
+## 九、快速开始
 
 ### 1. 克隆仓库
 
@@ -180,9 +200,9 @@ cd trafficmonitoring
 
 ---
 
-## 八、核心模块说明
+## 十、核心模块说明
 
-### 8.1 双数据源采集策略
+### 10.1 双数据源采集策略
 
 | 数据源 | 网络类型 | 采集方式 | 是否覆盖删除 |
 | --- | --- | --- | --- |
@@ -191,7 +211,7 @@ cd trafficmonitoring
 
 两数据源互不干扰，默认展示 `ALL` 聚合视图，可切换至 `MOBILE` 或 `WIFI` 查看分类明细。
 
-### 8.2 前台服务保活
+### 10.2 前台服务保活
 
 - 启动模式：`START_STICKY`
 - 唤醒锁：`PARTIAL_WAKE_LOCK`
@@ -199,12 +219,13 @@ cd trafficmonitoring
 - 数据清理：每 4 小时一次
 - 开机自启：`BootCompletedReceiver`
 
-### 8.3 设备重启检测
+### 10.3 设备重启检测
 
 通过监测 `TrafficStats.getTotalRxBytes()` 是否突然变小来判断设备重启，重启后清空快照重建基线，避免计数器归零导致的统计数据异常。
 
 ---
 
+<<<<<<< HEAD
 ## 九、真机运行截图
 
 > 以下截图为真机运行效果，点击可放大查看。
@@ -237,6 +258,9 @@ cd trafficmonitoring
 ---
 
 ## 十、版本记录
+=======
+## 十一、版本记录
+>>>>>>> 48985b9 (docs: README 优化截图布局)
 
 | 版本 | 日期 | 说明 |
 | --- | --- | --- |
@@ -247,7 +271,7 @@ cd trafficmonitoring
 
 ---
 
-## 十一、常见问题
+## 十二、常见问题
 
 **Q1：为什么统计不到第三方应用流量？**
 
@@ -267,13 +291,13 @@ cd trafficmonitoring
 
 ---
 
-## 十二、开源协议
+## 十三、开源协议
 
 本项目仅供学习交流使用，未经授权不得用于商业用途。
 
 ---
 
-## 十三、致谢
+## 十四、致谢
 
 感谢以下开源项目为本应用提供基础能力：
 
