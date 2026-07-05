@@ -1,0 +1,26 @@
+# Android / Gradle
+.gradle/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+build/
+**/build/
+.gh/
+.gradle-user-home/
+
+# IDE
+.idea/
+*.iml
+
+# Kotlin
+.kotlin/
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Signing
+*.jks
+*.keystore
+keystore.properties
