@@ -1,14 +1,26 @@
+<div align="center">
+
 # 知流 · 流量监控
 
-> 知晓流量 · 掌控网络 —— 一款基于 Android 系统 API 的轻量级流量监控应用，无需 Root，即可统计所有应用的移动数据与 WiFi 流量。
+![Kotlin](https://img.shields.io/badge/Kotlin-2.x-7F52FF?style=flat-square&logo=kotlin)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack%20Compose-1.7-4285F4?style=flat-square&logo=jetpackcompose)
+![Material 3](https://img.shields.io/badge/Material%203-1.3-757575?style=flat-square&logo=materialdesign)
+![Android 15](https://img.shields.io/badge/Android-15%20(API%2035)-3DDC84?style=flat-square&logo=android)
+![Gradle](https://img.shields.io/badge/Gradle-8.9-02303A?style=flat-square&logo=gradle)
+![Room](https://img.shields.io/badge/Room-2.6-34A853?style=flat-square&logo=google)
+![Min SDK](https://img.shields.io/badge/Min%20SDK-29%20(Android%2010)-FF6F00?style=flat-square)
+![Version](https://img.shields.io/badge/Version-v1.9.0-blue?style=flat-square)
+![License](https://img.shields.io/badge/License-Apache%202.0-yellow?style=flat-square)
+
+**基于 Android 系统 API 的轻量级流量监控应用 · 无需 Root · 覆盖全部应用**
+
+</div>
 
 ---
 
 ## 一、项目简介
 
-**知流**（TrafficMonitoring）是一款面向普通用户的 Android 流量统计工具，采用系统提供的 `TrafficStats` 与 `NetworkStatsManager` 双数据源采集策略，可精准统计第三方应用（微信、抖音、QQ、淘宝等）的上下行流量，支持今日 / 本周 / 本月 / 账期多维度统计、应用排行、分类构成分析、限额预警与数据导出。
-
-应用采用 Jetpack Compose + Material3 构建，简约蓝色 SaaS 风格，支持亮色 / 暗色模式，体验流畅、视觉克制。
+**知流**（TrafficMonitoring）是一款基于 Android 系统 API 的轻量级流量监控应用，无需 Root，即可统计所有应用的移动数据与 WiFi 流量。采用系统提供的 `TrafficStats` 与 `NetworkStatsManager` 双数据源采集策略，可精准统计第三方应用（微信、抖音、QQ、淘宝等）的上下行流量，支持今日 / 本周 / 本月 / 账期多维度统计、应用排行、分类构成分析、限额预警与数据导出。
 
 ---
 
