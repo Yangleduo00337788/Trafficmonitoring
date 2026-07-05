@@ -12,6 +12,28 @@
 
 ---
 
+## 版本信息
+
+| 项目 | 值 |
+| --- | --- |
+| 应用名称 | 知流 |
+| 应用包名 | com.yangleduo.trafficmonitoring |
+| 当前版本 | v1.9.0 |
+| 版本号 | 17 |
+| 最低系统 | Android 10 (API 29) |
+| 目标系统 | Android 15 (API 35) |
+| 编译 SDK | 35 |
+| 开发语言 | Kotlin |
+| UI 框架 | Jetpack Compose + Material3 |
+| 构建工具 | Gradle 8.9 |
+| 构建插件 | Android Gradle Plugin + KSP |
+| 签名方式 | release 签名（keystore.properties 配置） |
+| 代码混淆 | 已开启 R8 + 资源压缩 |
+| 应用大小 | 约 6 MB（release APK） |
+| 发布日期 | 2026-07-05 |
+
+---
+
 ## 二、功能特性
 
 | 模块 | 能力说明 |
