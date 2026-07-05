@@ -212,27 +212,27 @@ cd trafficmonitoring
 ### 9.1 开屏页
 
 <!-- 截图位置：开屏页 -->
-![开屏页](./screenshots/splash.png)
+![开屏页](screenshots/370405f408e361b6ad9e2ca7de632043.jpg)
 
 ### 9.2 总览首页
 
 <!-- 截图位置：首页总览 -->
-![总览首页](./screenshots/home.png)
+![总览首页](screenshots/bb0582103ab869381d58b92c5e1fad48.jpg)
 
 ### 9.3 趋势分析
 
 <!-- 截图位置：趋势页饼图 -->
-![趋势分析](./screenshots/trend.png)
+![趋势分析](screenshots/a4068f480dd8d7f14c5336f6c345e55a.jpg)
 
 ### 9.4 应用排行
 
 <!-- 截图位置：应用排行页 -->
-![应用排行](./screenshots/rank.png)
+![应用排行](screenshots/e7973344ad0a62cd102164e8bff1f8d6.jpg)
 
 ### 9.5 设置页
 
 <!-- 截图位置：设置页 -->
-![设置页](./screenshots/settings.png)
+![设置页](screenshots/de48f2fcbef5ddb308570d5551bf8a6d.jpg)
 
 ---
 
