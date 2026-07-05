@@ -181,7 +181,7 @@ app/src/main/java/com/yangleduo/trafficmonitoring/
 # Gitee（国内推荐）
 git clone git@gitee.com:yangleduo7788/trafficmonitoring.git
 # GitHub
-git clone https://github.com/Yangleduo00337788/zhiliu-traffic-test.git
+git clone https://github.com/Yangleduo00337788/Trafficmonitoring.git
 cd trafficmonitoring
 ```
 
@@ -313,4 +313,4 @@ cd trafficmonitoring
 
 > 项目地址：
 > - Gitee：[https://gitee.com/yangleduo7788/trafficmonitoring](https://gitee.com/yangleduo7788/trafficmonitoring)
-> - GitHub：[https://github.com/Yangleduo00337788/zhiliu-traffic-test](https://github.com/Yangleduo00337788/zhiliu-traffic-test)
+> - GitHub：[https://github.com/Yangleduo00337788/Trafficmonitoring](https://github.com/Yangleduo00337788/Trafficmonitoring)
